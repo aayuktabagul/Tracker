@@ -1,0 +1,1 @@
+<PUT firebaseConfig.js CONTENT HERE>
